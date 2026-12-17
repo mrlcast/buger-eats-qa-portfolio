@@ -6,7 +6,7 @@ Este documento reúne os cenários funcionais automatizados com Playwright, os
 testes diretos da API ViaCEP e o smoke test de performance com k6 para o site
 [`https://buger-eats.vercel.app/`](https://buger-eats.vercel.app/).
 
-O site tem duas páginas principais:
+O site tem duas páginas principais e são essas:
 
 - `/`: página inicial para cadastro de entregadores.
 - `/deliver`: formulário de cadastro de entregadores.
