@@ -39,6 +39,8 @@ tema claro/escuro. O workflow `.github/workflows/pages.yml` publica esse
 diretório após um push para `main` ou `master`. A fonte **GitHub Actions**
 precisa estar selecionada em
 **Settings → Pages**; ela já foi configurada para este repositório.
+Os ícones estáticos de carreira e formação ficam em `portfolio/assets/logos/` e
+não dependem de URLs temporárias de terceiros.
 
 Quando o workflow terminar, o endereço do portfólio será
 `https://mrlcast.github.io/buger-eats-qa-portfolio/`.
