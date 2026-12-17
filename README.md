@@ -41,6 +41,11 @@ precisa estar selecionada em
 **Settings → Pages**; ela já foi configurada para este repositório.
 Os ícones estáticos de carreira e formação ficam em `portfolio/assets/logos/` e
 não dependem de URLs temporárias de terceiros.
+Os certificados ficam em `portfolio/assets/certificates/`; atualize o catálogo
+em `portfolio/certificates.js` para adicionar, remover ou categorizar arquivos.
+A galeria mostra três itens por slide, mantendo a busca e os filtros.
+Os diplomas de graduação e pós-graduação são exibidos junto às formações; as
+cópias incluídas mascaram dados pessoais presentes nos documentos originais.
 
 Quando o workflow terminar, o endereço do portfólio será
 `https://mrlcast.github.io/buger-eats-qa-portfolio/`.

@@ -16,6 +16,7 @@
     />
     <title>Marlon Castilho — Senior QA · Automation · AI</title>
     <link rel="stylesheet" href="styles.css" />
+    <script src="certificates.js" defer></script>
     <script src="app.js" defer></script>
   </head>
   <body>
@@ -30,6 +31,7 @@
         <a href="#automation">automation</a>
         <a href="#cicd">ci/cd</a>
         <a href="#education">education</a>
+        <a href="#certificates">certificates</a>
         <a href="#contact">contact</a>
       </nav>
       <button class="theme-toggle" type="button" aria-label="Switch to light theme" aria-pressed="false">
@@ -416,6 +418,19 @@
                 <span>FINAL PAPER</span>
                 <p>A test plan relating Agile concepts to the role of planning in reducing costs and defects and supporting a healthier project environment.</p>
               </div>
+              <div class="education-diploma-links">
+                <button
+                  class="education-diploma-preview"
+                  type="button"
+                  data-certificate-title="Postgraduate diploma — Software Tests"
+                  data-certificate-src="assets/certificates/pos-graduacao.jpg"
+                  aria-label="Preview postgraduate diploma"
+                >
+                  <img src="assets/certificates/pos-graduacao.jpg" alt="" loading="lazy" decoding="async" />
+                  <span>View diploma</span>
+                </button>
+                <a class="education-diploma-download" href="assets/certificates/pos-graduacao.jpg" download>Download</a>
+              </div>
             </div>
           </article>
           <article class="education-item">
@@ -430,10 +445,80 @@
               <p class="education-level">UNDERGRADUATE</p>
               <h3>System Analysis and Development</h3>
               <p class="education-description">IT undergraduate degree establishing a foundation in systems analysis and software development.</p>
+              <div class="education-diploma-links">
+                <button
+                  class="education-diploma-preview"
+                  type="button"
+                  data-certificate-title="Undergraduate diploma — System Analysis and Development"
+                  data-certificate-src="assets/certificates/graduacao.jpg"
+                  aria-label="Preview undergraduate diploma"
+                >
+                  <img src="assets/certificates/graduacao.jpg" alt="" loading="lazy" decoding="async" />
+                  <span>View diploma</span>
+                </button>
+                <a class="education-diploma-download" href="assets/certificates/graduacao.jpg" download>Download</a>
+              </div>
             </div>
           </article>
         </div>
       </section>
+
+      <section class="content-section page-section" id="certificates" aria-labelledby="certificates-title">
+        <p class="section-kicker">// certifications</p>
+        <h2 id="certificates-title">Certificates &amp; learning</h2>
+        <p class="section-description">
+          A collection of technical training and professional development. Browse three at a time,
+          search by title, filter by category, preview each certificate, or download the original file.
+        </p>
+        <div class="certificate-toolbar">
+          <label class="certificate-search">
+            <span>Search certificates</span>
+            <input id="certificate-search" type="search" placeholder="e.g. Playwright, BDD, communication" />
+          </label>
+          <div class="certificate-filter-wrap">
+            <span class="certificate-filter-label">Filter by category</span>
+            <div class="certificate-filters" role="group" aria-label="Filter certificates by category"></div>
+          </div>
+        </div>
+        <div class="certificate-carousel" role="region" aria-label="Certificate results">
+          <button
+            class="certificate-carousel-arrow"
+            id="certificate-previous"
+            type="button"
+            aria-label="Previous three certificates"
+            disabled
+          >‹</button>
+          <div class="certificate-carousel-viewport">
+            <div class="certificate-carousel-track" id="certificate-grid"></div>
+          </div>
+          <button
+            class="certificate-carousel-arrow"
+            id="certificate-next"
+            type="button"
+            aria-label="Next three certificates"
+            disabled
+          >›</button>
+        </div>
+        <div class="certificate-carousel-footer">
+          <p class="certificate-count" id="certificate-count" aria-live="polite"></p>
+          <span class="certificate-page-indicator" id="certificate-page-indicator" aria-hidden="true"></span>
+        </div>
+      </section>
+
+      <dialog class="certificate-dialog" id="certificate-dialog" aria-labelledby="certificate-dialog-title">
+        <div class="certificate-dialog-header">
+          <div>
+            <p class="certificate-dialog-kicker">certificate preview</p>
+            <h3 id="certificate-dialog-title"></h3>
+          </div>
+          <button class="certificate-dialog-close" type="button" aria-label="Close certificate preview">×</button>
+        </div>
+        <div class="certificate-dialog-preview" id="certificate-preview"></div>
+        <div class="certificate-dialog-actions">
+          <a id="certificate-open" href="#" target="_blank" rel="noreferrer">Open in new tab ↗</a>
+          <a id="certificate-download" href="#" download>Download</a>
+        </div>
+      </dialog>
 
       <section class="contact-section page-section" id="contact" aria-labelledby="contact-title">
         <p class="section-kicker">// contact</p>
